@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --font-leckerli: "Leckerli One", cursive;
+    --logo: 400 2.5rem var(--font-leckerli);
+
+    --font-baloo:"Baloo 2", sans-serif;
+    --heading-md:700 1.75rem var(--font-baloo);
+    --heading-sm:700 1.125rem var(--font-baloo);
+
+    --font-family: "Open Sans", sans-serif;
+    --body-md: 400 1rem var(--font-family);
+    --body-sm: 400 0.875rem var(--font-family);
+    --body-xs: 400 0.75rem var(--font-family);
+
+    --text-body: #C8CDD0;
+    --text-heading: #F9F9F9;
+    --shape-background: #131516;
+    --shape-body: #212427;
+    --shape-button:#2D3136;
+    --shape-hover: #383D42;
+
+    --text-heading:#F9F9F9;
+    --text-body:#C8CDD0;
+
+
+    --acent-pink:#FF598B;
+    --input-base:#1C1F21;
+    --input-placeholder:#869198;
+
+    /*INPUTS*/
+    --input-stroke: #363B40;
+
+
+}

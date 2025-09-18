@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="import.css">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Leckerli+One&display=swap" rel="stylesheet">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&display=swap" rel="stylesheet">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wdth,wght@0,75..100,300..800;1,75..100,300..800&display=swap" rel="stylesheet">
+</head>
+
+
+    <body>
+  <main class="container">
+    <div class="pag-esquerda">
+      <div class="convite">
+      <h1>Festivite</h1>
+      <h3>Crie um convite digital para o seu evento</h2>
+      </div>
+    </div>
+
+    <div class="pag-direita">
+        <div class="box-vermelho">
+          <h1 id="md">Crie seu convite</h1>
+          <div class="titulo-sobreoevento">
+      <img src="icons/calendar.svg" alt="Calendario">
+      <h2>Sobre o evento</h2>
+          </div>
+
+         <form enctype="multipart/form-data" class="form">
+      <fieldset class="sobre-evento">
+        <div class="input-wrapper">
+          <label for="name-event">Título</label>
+          <input type="text" name="name-event" id="name-event" placeholder="Nome do Evento">
+        </div>
+
+        <div class="linhadupla">
+          <div class="input-wrapper">
+            <label for="inicio">Ínicio</label>
+            <input type="datetime" name="inicio" id="inicio" placeholder="DD/MM/AAAA, --:--">
+          </div>
+          
+        <div class="input-wrapper">
+          <label for="Fim">Fim</label>
+          <input type="datetime" name="Fim" id="Fim" placeholder="DD/MM/AAAA, --:--">
+        </div>
+        </div>
+
+        <div class="linhadupla">
+          <div class="input-wrapper">
+             <label>Tipo</label>
+          <div class="botoes-selecao">
+            <input type="radio" name="tipo" id="presencial" value="presencial" checked>
+            <label for="presencial">
+            <img src="icons/video (3).svg" alt="video">
+              Presencial
+          </label>
+
+            <input type="radio" name="tipo" id="online" value="online" checked>
+            <label for="online">
+              <img src="icons/building-2 (2).svg" alt="building-2">
+              Online
+            </label>
+        </div>
+         </div>
+         
+
+          
+        <div class="input-wrapper">
+          <label for="local">Local</label>
+          <input type="text" name="local" id="local" placeholder="Link ou endereço">
+        </div>
+
+        </div>
+
+         <div class="input-wrapper">
+          <label for="textarea">Descrição</label>
+          <textarea name="textarea" id="textarea" placeholder="Escreva detalhes sobre o evento"></textarea>
+        </div>
+
+      </fieldset>
+          </form>
+
+          <div class="second-page">
+            <img src="icons/paintbrush-vertical.svg" alt="">
+            <h2>Personalização</h2>
+          </div>
+      </div>
+    </div>
+  </main>
+</body>
