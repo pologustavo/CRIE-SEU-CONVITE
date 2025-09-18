@@ -4,11 +4,16 @@
   box-sizing: border-box;
 }
 
+body {
+  background-color: var(--shape-background);
+}
+
 .container {
 display: flex;
 height: 100%;
 width: 100%;
 justify-content: center;
+text-align: center;
 }
 
 .pag-esquerda {
@@ -16,6 +21,7 @@ display: flex;
 width:32.79%;
 background-image: url(image/Background\ \(1\).png);
 background-repeat: no-repeat;
+border-radius: 10px;
 }
 
 .pag-direita {
@@ -93,7 +99,7 @@ textarea {
 }
 
 .botoes-selecao label {
-    transition: all 0.3s ease; /* Transição suave */
+    transition: all 0.1s ease; /* Transição suave */
 }
 
 input::placeholder {

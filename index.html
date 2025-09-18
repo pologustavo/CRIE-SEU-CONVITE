@@ -92,10 +92,172 @@
           </form>
 
           <div class="second-page">
-            <img src="icons/paintbrush-vertical.svg" alt="">
+            <img src="icons/paintbrush-vertical.svg" alt="Pincel">
             <h2>Personalização</h2>
           </div>
+
+          <fieldset class="personalização">
+            <div class="input-wrapper">
+      <label>Cor principal</label>
+      <div class="color-selection">
+        <input type="radio" name="cor" id="cor1" value="#5DADE2">
+        <label for="cor1" class="color-option" style="background-color: #5DADE2;"></label>
+        
+        <input type="radio" name="cor" id="cor2" value="#8E44AD">
+        <label for="cor2" class="color-option" style="background-color: #8E44AD;"></label>
+        
+        <input type="radio" name="cor" id="cor3" value="#C44569">
+        <label for="cor3" class="color-option" style="background-color: #C44569;"></label>
+        
+        <input type="radio" name="cor" id="cor4" value="#E91E63">
+        <label for="cor4" class="color-option" style="background-color: #E91E63;"></label>
+        
+        <input type="radio" name="cor" id="cor5" value="#F06292" checked>
+        <label for="cor5" class="color-option" style="background-color: #F06292;"></label>
+        
+        <input type="radio" name="cor" id="cor6" value="#FF5722">
+        <label for="cor6" class="color-option" style="background-color: #FF5722;"></label>
+        
+        <input type="radio" name="cor" id="cor7" value="#FF9800">
+        <label for="cor7" class="color-option" style="background-color: #FF9800;"></label>
+        
+        <input type="radio" name="cor" id="cor8" value="#FFC107">
+        <label for="cor8" class="color-option" style="background-color: #FFC107;"></label>
+        
+        <input type="radio" name="cor" id="cor9" value="#CDDC39">
+        <label for="cor9" class="color-option" style="background-color: #CDDC39;"></label>
+        
+        <input type="radio" name="cor" id="cor10" value="#4CAF50">
+        <label for="cor10" class="color-option" style="background-color: #4CAF50;"></label>
+        
+        <input type="radio" name="cor" id="cor11" value="#00BCD4">
+        <label for="cor11" class="color-option" style="background-color: #00BCD4;"></label>
+      </div>
+    </div>
+
+              <div class="input-wrapper">
+            <label>Tema do evento</label>
+  <div class="theme-grid">
+    <input type="radio" name="tema" id="aniversario" value="aniversario" checked>
+    <label for="aniversario" class="theme-option">
+      <img src="image/Image (5).jpg" alt="Aniversário">
+      <span>Aniversário</span>
+    </label>
+    
+    <input type="radio" name="tema" id="infantil" value="infantil">
+    <label for="infantil" class="theme-option">
+      <img src="image/Image (6).jpg" alt="Infantil">
+      <span>Infantil</span>
+    </label>
+    
+    <input type="radio" name="tema" id="formatura" value="formatura">
+    <label for="formatura" class="theme-option">
+      <img src="image/Image (7).jpg" alt="Formatura">
+      <span>Formatura</span>
+    </label>
+    
+    <input type="radio" name="tema" id="casamento" value="casamento">
+    <label for="casamento" class="theme-option">
+      <img src="image/Image (8).jpg" alt="Casamento">
+      <span>Casamento</span>
+    </label>
+    
+    <input type="radio" name="tema" id="cha-bebe" value="cha-bebe">
+    <label for="cha-bebe" class="theme-option">
+      <img src="image/Image (9).jpg" alt="Chá de bebê">
+      <span>Chá de bebê</span>
+    </label>
+    
+    <input type="radio" name="tema" id="cha-panela" value="cha-panela">
+    <label for="cha-panela" class="theme-option">
+      <img src="image/Image (10).jpg" alt="Chá de panela">
+      <span>Chá de panela</span>
+    </label>
+    
+    <input type="radio" name="tema" id="carnaval" value="carnaval">
+    <label for="carnaval" class="theme-option">
+      <img src="image/Image (11).jpg" alt="Carnaval">
+      <span>Carnaval</span>
+    </label>
+    
+    <input type="radio" name="tema" id="pascoa" value="pascoa">
+    <label for="pascoa" class="theme-option">
+      <img src="image/Image (12).jpg" alt="Páscoa">
+      <span>Páscoa</span>
+    </label>
+    
+    <input type="radio" name="tema" id="sao-joao" value="sao-joao">
+    <label for="sao-joao" class="theme-option">
+      <img src="image/Image (13).jpg" alt="São João">
+      <span>São João</span>
+    </label>
+    
+    <input type="radio" name="tema" id="halloween" value="halloween">
+    <label for="halloween" class="theme-option">
+      <img src="image/Image (14).jpg" alt="Halloween">
+      <span>Halloween</span>
+    </label>
+    
+    <input type="radio" name="tema" id="natal" value="natal">
+    <label for="natal" class="theme-option">
+      <img src="image/Image (15).jpg" alt="Natal">
+      <span>Natal</span>
+    </label>
+    
+    <input type="radio" name="tema" id="outro" value="outro">
+    <label for="outro" class="theme-option">
+      <img src="image/Image (16).jpg" alt="Outro">
+      <span>Outro</span>
+    </label>
+  </div>
+</div>
+
+<div class="style">
+  <span id="theme-section">Estilo</span>
+  <span id="theme-section">Foto de Capa</span>
+</div>
+
+<div class="input-wrapper">
+  
+  <div class="file-upload-container">
+    <!-- Toggle Escuro/Claro -->
+    <div class="toggle-container">
+      <input type="checkbox" id="theme-toggle" class="toggle-input">
+      <label for="theme-toggle" class="toggle-label">
+        <span class="toggle-slider"></span>
+      </label>
+      <span class="toggle-text">Escuro</span>
+    </div>
+    
+    <!-- Botão de Upload -->
+    <div class="upload-section">
+      <input type="file" id="file-upload" accept="image/*" class="file-input">
+      <label for="file-upload" class="upload-btn">
+        <img src="icons/upload.svg" alt="">
+        Selecionar
+      </label>
+      <span class="file-status">Nenhum arquivo selecionado</span>
+    </div>
+
+  </div>
+</div>
+</fieldset>
+
       </div>
     </div>
   </main>
+
+  <script>
+document.addEventListener('DOMContentLoaded', function() {
+  document.getElementById('theme-toggle').addEventListener('change', function() {
+    const toggleText = document.querySelector('.toggle-text');
+    if (this.checked) {
+      toggleText.textContent = 'Claro';
+    } else {
+      toggleText.textContent = 'Escuro';
+    }
+  });
+});
+</script>
+</body>
 </body>
