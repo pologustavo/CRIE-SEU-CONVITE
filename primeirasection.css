@@ -5,15 +5,18 @@
 }
 
 body {
-  background-color: var(--shape-background);
+  display: flex;
+  width: 1220px;
+  margin: 0 auto;
+  background-color: #111112;
 }
 
 .container {
 display: flex;
+flex-wrap: wrap;
 height: 100%;
 width: 100%;
 justify-content: center;
-text-align: center;
 }
 
 .pag-esquerda {
@@ -54,6 +57,7 @@ label {
 #md {
   font:  var( --heading-md);
   color: var(--text-heading);
+  margin-bottom: 40px;
 }
 
 
@@ -62,7 +66,7 @@ label {
     flex-direction: column;
     justify-content: left;
     width: 560px;
-    height: 1736px;
+    height: 1957px;
     background-color:var(--shape-background);
     gap: 12px;
 }
@@ -74,6 +78,7 @@ input {
   background-color:var(--input-base);
   border: none;
   padding: 0 12px;
+  color: var(--text-body)
 }
 
 textarea {

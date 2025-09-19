@@ -88,8 +88,10 @@
           <textarea name="textarea" id="textarea" placeholder="Escreva detalhes sobre o evento"></textarea>
         </div>
 
+          <div class="divider"></div>
+
       </fieldset>
-          </form>
+          
 
           <div class="second-page">
             <img src="icons/paintbrush-vertical.svg" alt="Pincel">
@@ -240,24 +242,80 @@
     </div>
 
   </div>
-</div>
+</div>    
 </fieldset>
+
+            <fieldset class="contact">
+              <div class="contact-dados">
+                <img src="icons/contact.svg" alt="">
+                <h2>Dados para contato</h2>
+              </div>
+
+              <div class="input-wrapper">
+                <label for="name">Nome</label>
+                <input type="text" name="name" id="name" placeholder="Nome completo" required>
+              </div>
+
+              <div class="email-tel">
+              <div class="input-wrapper">
+                <label for="email">E-mail</label>
+                <input type="text" name="email" id="email" placeholder="exemplo@email.com">
+              </div>
+
+              <div class="input-wrapper">
+                <label for="tel">Telefone</label>
+                <input type="text" name="tel" id="tel" placeholder="(99) 9999-9999">
+              </div>
+              </div>
+
+              <div class="divider"></div>
+
+
+              <div class="checkbox1">
+              <label class="checkbox">
+                <input type="checkbox" name="Termos" id="Termos">
+                 <span class="checkmark"></span>
+                <h3>Li e concordo com os <a href="">Termos e Condições</a> e com a <a href="">Política de Privacidade</a></h3>
+              </label>
+
+                <label class="checkbox">
+                <input type="checkbox" name="Termos" id="Termos">
+                <span class="checkmark"></span>
+                <span class=span-text>Aceito receber atualizações e promoções por e-mail</span>
+                </label>
+
+                <label class="checkbox">
+                <input type="checkbox" name="Termos" id="Termos"> 
+                <span class="checkmark"></span>
+                <h3>Aceito receber atualizações e promoções por SMS</h3>
+                </label>
+              </div>
+
+              <div class="button1">
+                <button> <img src="icons/ticket.svg" alt="ticket "id=ticket>Gerar convite</button>
+              </div>
+
+              
+
+
+              </form>
+            </fieldset>
 
       </div>
     </div>
   </main>
 
   <script>
-document.addEventListener('DOMContentLoaded', function() {
-  document.getElementById('theme-toggle').addEventListener('change', function() {
-    const toggleText = document.querySelector('.toggle-text');
-    if (this.checked) {
-      toggleText.textContent = 'Claro';
+    const toggle = document.getElementById('theme-toggle');
+  const toggleText = document.querySelector('.toggle-text');
+
+  toggle.addEventListener('change', () => {
+    if (toggle.checked) {
+      toggleText.textContent = 'Claro'; // quando ligado, escreve "Claro"
     } else {
-      toggleText.textContent = 'Escuro';
+      toggleText.textContent = 'Escuro'; // quando desligado, volta para "Escuro"
     }
   });
-});
-</script>
+  </script>
 </body>
 </body>
